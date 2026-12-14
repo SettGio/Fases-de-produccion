@@ -1,86 +1,402 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>interface explicativa</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-<style>
-    .caja1 {
-        background-color: yellow;
-height: 150px;
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>interface explicativa</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <style>
+    body {
+      background-color: rgb(255, 242, 185);
+      margin: 0;
     }
-.caja2{
-    background-color: green;
-    height: 900px;
-}
-.caja3 {
-    background-color: red;
-    height: 900px;
-}
-.caja4{
-    background-color: rgb(247, 0, 255);
-    height:200px;
-}
-</style>
 
-  </head>
-  <body>
-    <h1 class="text-center">fase de produccion</h1>
-<div class="container-flud">
-    <div class="row">
-        <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 caja1">
-            <!-- As a link -->
-<nav class="navbar bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">Sergio Guasca</a>
-  </div>
-</nav>
-        </div>
-        <div class="col-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 caja2">
+    /* Contenedor superior limpio y con fondo negro */
+    .caja1 {
+      background-color: #000000 !important;
+      color: #e6b830 !important;
+      position: relative !important;
+      z-index: 5 !important;
+      overflow: hidden !important;
+      padding-top: 14px !important;
+      padding-bottom: 14px !important;
+    }
 
-            <!--AQUI COMIENZA MI BOTONERA-->
+    /* Evita que las garras se salgan o crezcan de más */
+    .caja1 .header-centro {
+      position: relative !important;
+      min-height: 120px !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      overflow: hidden !important;
+    }
 
-         <div class="btn-group-vertical" role="group" aria-label="Vertical button group">
-  <button type="button" class="btn" style="background-color: rgb(43, 137, 226);">Investigación</button>
-  <button type="button" class="btn" style="background-color: blueviolet;">brief</button>
-  <button type="button" class="btn" style="background-color: blueviolet;">concepto de idea</button>
-  <button type="button" class="btn" style="background-color: blueviolet;">producto</button>
-  <button type="button" class="btn" style="background-color: blueviolet;">bocetos</button>
-  <button type="button" class="btn" style="background-color: blueviolet;">fireware</button>
-  <button type="button" class="btn" style="background-color: blueviolet;">mockups</button>
-  <button type="button" class="btn" style="background-color: blueviolet;">prototipo</button>
-  <button type="button" class="btn" style="background-color: blueviolet;">manual de marca</button>
-  <button type="button" class="btn" style="background-color: blueviolet;">diseño de personaje</button>
-  <button type="button" class="btn" style="background-color: blueviolet;">portafolio de diseñador</button>
-  
-</div>
-        </div>
+    .caja1 .header-garras {
+      position: absolute !important;
+      top: 50% !important;
+      left: 50% !important;
+      transform: translate(-50%, -50%) !important;
+      max-height: 120px !important;
+      max-width: 90% !important;
+      width: auto !important;
+      height: auto !important;
+      opacity: 0.55 !important;
+      pointer-events: none !important;
+      z-index: 1 !important;
+    }
 
-        <div class="col-9 col-sm-9 col-md-9 col-lg-9 col-xl-9 col-xxl-9 caja3">
-        <!--Aqui va el pdf-->
-        <iframe
-  src="https://ejemplo.com"
-  width="100%"
-  height="600px"
-  title="Visor de PDF"> 
-</iframe>
-        </div>
-        <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 caja4">
-            <!--Aquí va el brief-->
-            <iframe
-  src="https://ejemplo.com"
-  width="100%"
-  height="600px"
-  title="Visor de PDF">
-</iframe>
+    .caja1 .header-textos {
+      position: relative !important;
+      z-index: 2 !important;
+      width: 100% !important;
+      margin: 0 auto !important;
+      text-align: center !important;
+      font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif !important;
+    }
 
+    .caja1 .header-nombre {
+      color: #f2c94c !important;
+      font-size: clamp(1.6rem, 3.2vw, 2.5rem) !important;
+      font-weight: 700 !important;
+      line-height: 1.05 !important;
+      letter-spacing: 0.4px;
+    }
+
+    .caja1 .header-rol {
+      color: #e6b830 !important;
+      font-size: clamp(1.05rem, 2vw, 1.5rem) !important;
+      font-weight: 600 !important;
+      line-height: 1.2 !important;
+    }
+
+    .caja1 .header-frase {
+      color: #e6b830 !important;
+      font-size: clamp(1rem, 1.8vw, 1.35rem) !important;
+      font-style: italic !important;
+      line-height: 1.25 !important;
+    }
+
+    /* Evita que el logo del león se corte o desborde */
+    .caja1 .header-ilustracion {
+      max-height: 120px !important;
+      max-width: 100% !important;
+      width: auto !important;
+      height: auto !important;
+      object-fit: contain !important;
+      display: inline-block !important;
+    }
+
+    /* Ajuste para celular: todo centrado y sin amontonarse */
+    @media (max-width: 767.98px) {
+      .caja1 .header-centro {
+        min-height: 100px !important;
+      }
+
+      .caja1 .header-garras {
+        max-height: 95px !important;
+      }
+
+      .caja1 .header-ilustracion {
+        max-height: 95px !important;
+        margin-top: 8px !important;
+      }
+    }
+
+    /* Botonera en dorado */
+    .caja2 {
+      background-color: rgb(255, 242, 185);
+      padding: 12px;
+    }
+
+    .btn-group-vertical .btn {
+      background-color: rgb(0, 0, 0);
+      color: #e6b830 !important;
+      border-color: rgba(230, 184, 48, 0.15);
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-group-vertical .btn:hover,
+    .btn-group-vertical .btn:focus,
+    .btn-group-vertical .btn.activo {
+      color: #ffe07d !important;
+      background-color: #1c1c1c !important;
+      border-color: rgba(230, 184, 48, 0.5);
+    }
+
+    /* Zona del PDF adaptable a PC y celular */
+    .caja3 {
+      background-color: rgb(255, 242, 185);
+      padding: 12px;
+    }
+
+    .barra-pdf {
+      background-color: #000000;
+      color: #e6b830;
+      border-radius: 6px;
+      padding: 10px 14px;
+      margin-bottom: 12px;
+    }
+
+    .barra-pdf-titulo {
+      color: #f2c94c;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .btn-abrir-pdf {
+      background-color: transparent;
+      color: #e6b830 !important;
+      border: 1px solid rgba(230, 184, 48, 0.5);
+      font-size: 0.85rem;
+    }
+
+    .btn-abrir-pdf:hover {
+      background-color: #1c1c1c;
+      color: #ffe07d !important;
+    }
+
+    .visor-pdf-contenedor {
+      width: 100%;
+      min-height: 360px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .pagina-pdf-canvas {
+      max-width: 100%;
+      width: 100%;
+      height: auto !important;
+      display: block;
+      background-color: #ffffff;
+      border-radius: 4px;
+    }
+
+    /* Footer en negro y dorado */
+    .caja4 {
+      background-color: rgb(0, 0, 0);
+    }
+
+    .footer-sitio {
+      color: #e6b830;
+    }
+
+    .footer-sitio .footer-titulo,
+    .footer-sitio .footer-subtitulo {
+      color: #f2c94c;
+      font-size: 1.05rem;
+    }
+
+    .footer-sitio .footer-texto,
+    .footer-sitio .footer-copy {
+      color: #d9a726;
+      font-size: 0.85rem;
+      line-height: 1.3;
+    }
+
+    .footer-sitio .footer-link {
+      color: #e6b830;
+    }
+
+    .footer-sitio .footer-link:hover {
+      color: #ffe07d;
+    }
+  </style>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container-fluid p-0">
+    <!-- FILA 1: CABECERA -->
+    <div class="row g-0">
+      <div class="col-12 caja1 py-2 px-3">
+        <div class="row align-items-center g-2">
+          <!-- Centro: Garras + Textos centrados respecto a toda la cabecera -->
+          <div class="col-12 col-md-6 offset-md-3 text-center header-centro">
+            <img src="multimedia/garras1.webp" alt="" aria-hidden="true" class="header-garras">
+            <div class="header-textos">
+              <p class="header-nombre mb-0">Sergio Guasca</p>
+              <p class="header-rol mb-1">Diseñador Gráfico</p>
+              <p class="header-frase mb-0">Brillaré como fuego solar</p>
+            </div>
+          </div>
+
+          <!-- Derecha: Logo león -->
+          <div class="col-12 col-md-3 text-center text-md-end">
+            <img src="multimedia/logo-leon2.webp" alt="Ilustración" class="header-ilustracion img-fluid">
+          </div>
         </div>
-            
-        </div>
+      </div>
     </div>
-</div>
+
+    <!-- FILA 2: BOTONERA + VISOR PDF -->
+    <div class="row g-0">
+      <div class="col-12 col-md-3 caja2">
+        <!-- AQUÍ COMIENZA LA BOTONERA CON LOS 9 PDFs -->
+        <div class="btn-group-vertical sticky-top w-100" role="group" aria-label="Menú de documentos PDF">
+          <button type="button" class="btn btn-pdf activo" data-titulo="Investigación"
+            data-pdf="pdf/INFORME DE REFERENTES DE DISEÑADORES.pdf">Investigación</button>
+
+          <button type="button" class="btn btn-pdf" data-titulo="Brief"
+            data-pdf="pdf/BRIEF.pdf">Brief</button>
+
+          <button type="button" class="btn btn-pdf" data-titulo="Concepto de idea"
+            data-pdf="pdf/CONCEPTO DE IDEA.pdf">Concepto de idea</button>
+
+          <button type="button" class="btn btn-pdf" data-titulo="Bocetos"
+            data-pdf="pdf/bocetos.pdf">Bocetos</button>
+
+          <button type="button" class="btn btn-pdf" data-titulo="Wireframe"
+            data-pdf="pdf/WIREFRAME (1).pdf">Wireframe</button>
+
+          <button type="button" class="btn btn-pdf" data-titulo="Mockups"
+            data-pdf="pdf/MOCKUPS (1).pdf">Mockups</button>
+
+          <button type="button" class="btn btn-pdf" data-titulo="Manual de marca"
+            data-pdf="pdf/MANUAL DE MARCA3.0.pdf">Manual de marca</button>
+
+          <button type="button" class="btn btn-pdf" data-titulo="Diseño de personaje"
+            data-pdf="pdf/DISEÑO DE PERSONAJE_compressed.pdf">Diseño de personaje</button>
+
+          <button type="button" class="btn btn-pdf" data-titulo="Portafolio de diseñador"
+            data-pdf="pdf/PORTAFOLIO DE DISEÑADOR.pdf">Portafolio de diseñador</button>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-9 caja3" id="seccion-visor">
+        <!-- Barra superior con el título del documento activo y botón para abrirlo aparte -->
+        <div class="barra-pdf d-flex flex-wrap justify-content-between align-items-center gap-2">
+          <p id="titulo-pdf-activo" class="barra-pdf-titulo">Investigación</p>
+          <a id="enlace-pdf-activo" href="pdf/INFORME DE REFERENTES DE DISEÑADORES.pdf" target="_blank"
+            rel="noopener noreferrer" class="btn btn-sm btn-abrir-pdf">
+            Abrir PDF completo
+          </a>
+          
+        </div>
         
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-  </body>
+        <!-- Contenedor donde PDF.js dibuja todas las hojas completas -->
+        <div id="visor-pdf-canvas" class="visor-pdf-contenedor"></div>
+      </div>
+    </div>
+
+    <!-- FILA 3: FOOTER -->
+    <div class="row g-0">
+      <div class="col-12 caja4">
+        <footer class="footer-sitio py-3">
+          <div class="container">
+            <div class="row gy-2">
+              <div class="col-12 col-md-6">
+                <h5 class="footer-titulo mb-1">Mi Marca / Portafolio</h5>
+                <p class="footer-texto mb-0">
+                  Breve descripción de lo que haces o del proyecto.
+                </p>
+              </div>
+            </div>
+
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center mt-2 pt-2">
+              <span class="footer-copy">© 2026 Todos los derechos reservados.</span>
+              <span class="footer-copy">Hecho con HTML, CSS y Bootstrap</span>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts de Bootstrap y PDF.js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script>
+    const contenedorPdf = document.getElementById("visor-pdf-canvas");
+    const tituloPdfActivo = document.getElementById("titulo-pdf-activo");
+    const enlacePdfActivo = document.getElementById("enlace-pdf-activo");
+    const botonesPdf = document.querySelectorAll(".btn-pdf");
+
+    let urlActual = "pdf/INFORME DE REFERENTES DE DISEÑADORES.pdf";
+
+    if (window.pdfjsLib) {
+      pdfjsLib.GlobalWorkerOptions.workerSrc =
+        "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+    }
+
+    async function mostrarPdf(url, titulo) {
+      urlActual = url;
+      if (titulo && tituloPdfActivo) tituloPdfActivo.textContent = titulo;
+      if (enlacePdfActivo) enlacePdfActivo.href = url;
+
+      if (!window.pdfjsLib || !contenedorPdf) return;
+
+      contenedorPdf.innerHTML = '<p class="text-center py-4 mb-0">Cargando documento...</p>';
+
+      try {
+        const pdf = await pdfjsLib.getDocument(encodeURI(url)).promise;
+        contenedorPdf.innerHTML = "";
+
+        const anchoDisponible = contenedorPdf.clientWidth || 340;
+        const factorNitidez = Math.min(window.devicePixelRatio || 1, 2);
+
+        for (let numPagina = 1; numPagina <= pdf.numPages; numPagina++) {
+          const pagina = await pdf.getPage(numPagina);
+          const viewportBase = pagina.getViewport({ scale: 1 });
+          const escalaVisual = anchoDisponible / viewportBase.width;
+          const viewport = pagina.getViewport({ scale: escalaVisual * factorNitidez });
+
+          const canvas = document.createElement("canvas");
+          const contexto = canvas.getContext("2d");
+          canvas.width = viewport.width;
+          canvas.height = viewport.height;
+          canvas.className = "pagina-pdf-canvas mb-3 shadow-sm";
+
+          contenedorPdf.appendChild(canvas);
+          await pagina.render({ canvasContext: contexto, viewport }).promise;
+        }
+      } catch (error) {
+        contenedorPdf.innerHTML =
+          '<div class="text-center p-4">' +
+          '<p class="mb-2">No se pudo previsualizar este archivo aquí (revisa que el nombre del archivo en la carpeta <strong>pdf/</strong> coincida exactamente).</p>' +
+          '<a href="' + encodeURI(url) + '" target="_blank" rel="noopener" class="btn btn-dark" style="color:#e6b830;">Abrir PDF directamente</a>' +
+          '</div>';
+      }
+    }
+
+    // Cambiar de PDF al hacer clic en cada botón
+    botonesPdf.forEach((boton) => {
+      boton.addEventListener("click", () => {
+        botonesPdf.forEach((b) => b.classList.remove("activo"));
+        boton.classList.add("activo");
+
+        const nuevaUrl = boton.getAttribute("data-pdf");
+        const nuevoTitulo = boton.getAttribute("data-titulo");
+        mostrarPdf(nuevaUrl, nuevoTitulo);
+
+        // En celular, desplaza suavemente hacia el visor para ver el documento
+        if (window.innerWidth < 768) {
+          document.getElementById("seccion-visor").scrollIntoView({ behavior: "smooth" });
+        }
+      });
+    });
+
+    // Carga el primer PDF al abrir la página
+    mostrarPdf(urlActual, "Investigación");
+
+    // Reajusta el ancho si cambias entre vista PC y celular
+    let temporizadorResize;
+    window.addEventListener("resize", () => {
+      clearTimeout(temporizadorResize);
+      temporizadorResize = setTimeout(() => {
+        mostrarPdf(urlActual, tituloPdfActivo.textContent);
+      }, 300);
+    });
+  </script>
+</body>
+
 </html>
